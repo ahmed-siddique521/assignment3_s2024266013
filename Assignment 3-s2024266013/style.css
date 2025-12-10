@@ -1,0 +1,356 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+.backgroundimg {
+    width: 100%;
+    height: 100vh;
+    background: url("header-image.jpg") no-repeat center center/cover;
+    position: relative;
+}
+
+
+
+.headerimgtext {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+.deganvy {
+    display: flex;
+    width: 90%;
+    margin: 60px auto;
+    background-color: #f2f2f2;
+    overflow: hidden;
+}
+
+.deganvyimg {
+    width: 50%;
+}
+
+.deganvyimg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.deganvytext {
+    width: 50%;
+    padding: 20px;
+}
+
+.deganvytext h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.deganvytext p {
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: center;
+}
+
+
+.desert {
+    display: flex;
+    width: 90%;
+    margin: 60px auto;
+    background-color: #f2f2f2;
+    overflow: hidden;
+}
+
+.desertimg {
+    width: 50%;
+}
+
+.desertimg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.deserttext {
+    width: 50%;
+    padding: 20px;
+}
+
+.deserttext h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.deserttext p {
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: center;
+}
+
+.threecards-container {
+    width: 100%;
+    height: 450px;
+    background-color: #e6e6e6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.threecards {
+    display: flex;
+    height: 350px;
+
+}
+
+
+.threecards div {
+    background-color: white;
+    padding: 20px;
+    width: 280px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.firstcard {
+    background-color: rgb(68, 63, 63) !important
+}
+
+.firstcard h5 {
+    color: white;
+}
+
+.firstcard p {
+    color: white;
+}
+
+.secondcard h5 {
+    color: white;
+}
+
+.secondcard p {
+    color: white;
+}
+
+.secondcard {
+    background-color: rgb(231, 122, 122) !important
+}
+
+.footer {
+    width: 100%;
+    height: 80px;
+    background-color: #222;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 16px;
+    margin-top: 50px;
+}
+
+.navbar {
+    background-color: rgb(3, 37, 37) !important;
+
+}
+
+.navbar-brand {
+    color: white;
+}
+
+.nav-link {
+    color: white;
+}
+
+/* mainly page2 */
+
+.redline {
+    background-color: rgb(190, 38, 38);
+    height: 6px;
+    width: 75%;
+    margin-top: 20px;
+}
+
+.about-section {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 50px;
+}
+
+.about-section p {
+    margin: 15px;
+}
+
+.aboutredp {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+
+}
+
+.aboutredp p {
+    width: 75%;
+    letter-spacing: 2px;
+    word-spacing: 3px;
+    font-size: medium;
+    margin-bottom: 75px;
+}
+
+.aboutus {
+    margin-right: auto;
+    margin-left: 150px;
+}
+
+.list-items {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    text-align: center;
+    gap: 200px
+}
+
+.stats {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    margin-top: 75px;
+}
+
+.stats h3 {
+    color: red;
+}
+
+.stats p {
+    font-size: large;
+    margin-right: 10px;
+}
+
+.cta {
+    width: 75%;
+    display: flex;
+    margin-top: 50px;
+    background-color: rgb(153, 120, 120);
+    margin-bottom: 100px;
+}
+
+.para {
+    margin-right: 100px;
+}
+
+.button {
+    margin-left: auto;
+}
+
+
+/* mainly page3 */
+
+.contact-container {
+    display: flex;
+    justify-content: space-between;
+    padding: 50px;
+    background-color: #fff;
+}
+
+
+.contact-info {
+    width: 48%;
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-info .location,
+.contact-info .email,
+.contact-info .call {
+    display: flex;
+    margin-bottom: 20px;
+
+}
+
+.contact-info .icon {
+    font-size: 24px;
+    color: #d11f3e;
+    margin-right: 10px;
+}
+
+.contact-info h3 {
+    font-size: 22px;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.contact-info p {
+    color: #777;
+    font-size: 14px;
+}
+
+.contact-info .image img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+
+.contact-form {
+    width: 48%;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+}
+
+.contact-form h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.contact-form p {
+    color: #777;
+    margin-bottom: 20px;
+}
+
+.contact-form .form-group {
+    margin-bottom: 20px;
+}
+
+.contact-form .form-group label {
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 8px;
+    display: block;
+}
+
+.contact-form .form-group input,
+.contact-form .form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.contact-form .submit-btn {
+    padding: 12px 30px;
+    background-color: #d11f3e;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.contact-form .submit-btn:hover {
+    background-color: #a10f2f;
+}
